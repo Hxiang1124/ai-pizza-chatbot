@@ -17,6 +17,7 @@ PostgreSQL
 HTML/CSS/JS
 
 Make sure add a table named orders in PostgreSQL database:
+
 CREATE TABLE orders (
     id SERIAL PRIMARY KEY,
     customer_name TEXT,
